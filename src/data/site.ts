@@ -12,7 +12,7 @@ export const site = {
   github: "https://github.com/venkata-leeladhar-abburi",
   studio: "https://onestop-solutions.in",
   resume: "/resume.pdf",
-  avatar: null as string | null, // e.g. "/me/avatar.jpg"
+  avatar: "/me/avatar.jpg" as string | null,
   currentlyAt: "Founder at One Stop Solutions",
   previouslyAt: "Previously at Vision Triad",
   available: "Open to UX roles & thoughtful projects",
@@ -24,7 +24,7 @@ export const site = {
     skills: ["User Research", "Design Systems", "Prototyping", "Dashboards"],
   },
   worksNote:
-    "Real products, live in a school, a silk factory and a police district. Here is how they came together.",
+    "Real products, live in a school, a silk house, a college and a 6,000-student fest. Here is how they came together.",
   cta: {
     body:
       "I'm happiest digging into messy, role-heavy problems with smart people, and shipping things that make someone's working day easier.",
@@ -52,10 +52,10 @@ export const projects: Project[] = [
     date: "Vision Triad · 2026",
     title: "Timelly",
     blurb:
-      "717 students and 30+ teachers at Lotus School swapped paper and WhatsApp for one school platform.",
+      "717 students and 30+ teachers at Lotus School swapped paper registers and WhatsApp groups for one school platform.",
     tags: ["EdTech SaaS", "Dashboards"],
     theme: "blue",
-    image: null,
+    image: "/work/timelly.webp",
     href: "https://app.timelly.in",
   },
   {
@@ -64,23 +64,23 @@ export const projects: Project[] = [
     date: "Vision Triad · 2026",
     title: "Beere Silks ERP",
     blurb:
-      "Inventory, production, weavers and geofenced attendance for a silk house, in one live ERP.",
-    tags: ["Manufacturing", "Role-based"],
+      "A Dharmavaram silk house making sarees since 1999 now runs yarn to sale in one ERP: six role portals, GST bills and WhatsApp reports.",
+    tags: ["Manufacturing", "6 role portals"],
     theme: "ink",
-    image: null,
+    image: "/work/beere-erp.webp",
     href: "https://erp.beere-kesava-and-brothers.org",
   },
   {
-    slug: "grievance-portal",
+    slug: "s-campus",
     number: "03",
     date: "Shraddha · 2025",
-    title: "Police Portal",
+    title: "S-Campus",
     blurb:
-      "Visitors register by QR code at hotels, and Sri Sathya Sai District Police track arrivals in real time.",
-    tags: ["GovTech", "Public safety"],
+      "Admissions to transport in one college system, with its own login for admins, faculty, students, parents and drivers.",
+    tags: ["College SaaS", "9 portals"],
     theme: "yellow",
-    image: null,
-    href: "/contact",
+    image: "/work/s-campus.webp",
+    href: "https://s-campus.figma.site",
   },
   {
     slug: "ornate-26",
@@ -88,10 +88,10 @@ export const projects: Project[] = [
     date: "RGUKT Ongole · 2026",
     title: "Ornate '26",
     blurb:
-      "A college fest turned into a space world where 6,000+ students chase points, badges and certificates.",
+      "A college fest turned into a space world: 6,000+ students unlock events like missions, and organisers run it all from one dashboard.",
     tags: ["Gamification", "Team lead"],
     theme: "pink",
-    image: null,
+    image: "/work/ornate-26.webp",
     href: "https://ornate-one.vercel.app",
   },
 ];

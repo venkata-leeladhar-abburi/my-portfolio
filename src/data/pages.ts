@@ -2,7 +2,7 @@
 // Images: set a path (e.g. "/me/portrait.jpg", file placed in /public/me) instead of null.
 
 export const aboutPage = {
-  portrait: { image: null as string | null, caption: "it's me" },
+  portrait: { image: "/me/avatar.jpg" as string | null, caption: "it's me" },
   intro: [
     "I design the tools people use to run a school, a silk factory or a police district. The people using them are busy, often on a phone, and have real work to finish. My job is to make the screen the easy part of their day.",
     "I've designed for teams of two and led a team of ten. I've interviewed principals, weavers, hotel staff and students, and I've built design systems from scratch for products with eleven different roles. What stays the same is talking to the people first, working closely with developers, and testing every release before it goes live.",
@@ -86,19 +86,39 @@ export const aboutPage = {
 };
 
 export const caseStudies = {
-  // One short line per project, shown under the title on the Case study page.
+  // One short line per featured project, shown under the title on the Case study page.
   lines: {
     timelly: "A school swapped paper registers and WhatsApp groups for one calm dashboard.",
-    "beere-erp": "From stock books to a live ERP that weavers, managers and owners all use.",
-    "grievance-portal": "Hotel staff register foreign visitors by QR, and police see arrivals live.",
+    "beere-erp": "From notebooks and phone calls to a live ERP that weavers, staff and owners all use.",
+    "s-campus": "Nine portals, one platform for the whole college, from admissions to the bus route.",
     "ornate-26": "Turning a college fest into a game 6,000+ students actually wanted to play.",
   } as Record<string, string>,
   dates: {
     timelly: "Nov 2026",
     "beere-erp": "Oct 2026",
-    "grievance-portal": "Jan 2026",
+    "s-campus": "2025",
     "ornate-26": "Jan 2026",
   } as Record<string, string>,
+  // More work from One Stop Solutions, shown after the featured four.
+  more: [
+    { slug: "aaravi", title: "Aaravi Collectives", tab: "Brand site", line: "A luxury silk label's heritage, told in cinematic scenes, with a waitlist before launch.", image: "/work/aaravi.webp", href: "https://aaravi-collectives.vercel.app" },
+    { slug: "ngb", title: "NGB Evolve", tab: "Coaching site", line: "A bold black-and-lime site that turns a fitness creator's followers into sign-ups.", image: "/work/ngb.webp", href: "https://fitness-platform-ngb.vercel.app" },
+    { slug: "ornate-core", title: "Ornate Core", tab: "Dashboards", line: "The event system behind Ornate: branches, events, schedules and live standings.", image: "/work/ornate-core.webp", href: "https://ornate-ems.figma.site" },
+    { slug: "sapience", title: "Sapience S2P", tab: "AI website", line: "A website for an enterprise platform where AI agents run business processes end to end.", image: "/work/sapience.webp", href: "https://sapiences2p-bice.vercel.app" },
+    { slug: "lumora", title: "Lumora Health", tab: "Clinic site", line: "Services, doctors and bookings for a gentle, modern dental clinic.", image: "/work/lumora.webp", href: "https://lumora-health-services.vercel.app" },
+    { slug: "timelly-deck", title: "Timelly pitch deck", tab: "Pitch deck", line: "An investor deck built as a website, so the story scrolls instead of clicks.", image: "/work/timelly-deck.webp", href: "https://pitchdeck.timelly.in" },
+  ],
+  // Smaller or private projects, listed by name only.
+  also: [
+    { title: "Police Portal", note: "Foreign nationals grievance portal for Sri Sathya Sai District Police" },
+    { title: "LimitX", note: "A Flutter app for paying tuition fees and finding tutors" },
+    { title: "Agency OS", note: "Our own platform for running an agency", href: "https://agency-os-oss.vercel.app" },
+    { title: "Billing app", note: "Store billing with WhatsApp offers" },
+    { title: "BigLogic.ai", note: "Website for a US AI company", href: "https://big-logic-d3.vercel.app" },
+    { title: "Bookaholic", note: "An online store for e-books", href: "https://bookaholic-main.vercel.app" },
+    { title: "SSE College", note: "Moodle, a hostel system and a website redesign" },
+    { title: "UMS for SSIT", note: "11 role-based dashboards and their design system" },
+  ] as { title: string; note: string; href?: string }[],
 };
 
 export const servicesPage = {
