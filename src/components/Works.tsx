@@ -51,7 +51,9 @@ function Folder({ p, index }: { p: Project; index: number }) {
 
         <div className="folder-media">
           <div className="frame">
-            <ImageSlot src={p.image} alt={`${p.title} preview`} label={p.title} />
+            <div className="frame-img">
+              <ImageSlot src={p.image} alt={`${p.title} preview`} label={p.title} />
+            </div>
             <span className="frame-line" />
             <span className="fsq tl" />
             <span className="fsq tr" />
@@ -59,7 +61,7 @@ function Folder({ p, index }: { p: Project; index: number }) {
             <span className="fsq br" />
             <span className="frame-chip mono">
               <IconImage size={20} />
-              {p.slug}.jpg
+              {p.image ? p.image.split("/").pop() : `${p.slug}.jpg`}
             </span>
           </div>
         </div>

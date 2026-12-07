@@ -19,7 +19,7 @@ export const site = {
   heroLine: "I design enterprise products people actually use",
   about: {
     polaroidLeft: { image: null as string | null, caption: "me, 2026" },
-    polaroidRight: { image: null as string | null, caption: "my desk" },
+    polaroidRight: { image: "/me/exploring.jpg" as string | null, caption: "out exploring" },
     // Rendered as: "I'm Leeladhar [sticker] a UX designer in Ongole who gets excited [sticker] about making complicated things simple [sticker]."
     skills: ["User Research", "Design Systems", "Prototyping", "Dashboards"],
   },

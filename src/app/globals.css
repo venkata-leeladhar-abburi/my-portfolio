@@ -989,7 +989,7 @@ a {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  width: 50%;
+  width: 38%;
   padding: 32px 16px 0 0;
 }
 .folder-text {
@@ -1066,12 +1066,23 @@ a {
 
 .folder-media {
   position: relative;
-  width: 50%;
+  width: 62%;
 }
 .frame {
   position: absolute;
-  inset: 0;
+  top: 50%;
+  left: 0;
+  translate: 0 -50%;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 100%;
 }
+.frame-img {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.frame-img .slot-img { object-position: left top; }
 .frame-line {
   position: absolute;
   inset: 0;
@@ -1466,7 +1477,7 @@ a {
   .folder-content, .folder-media { width: 100%; }
   .folder-content { padding: 8px 0 0; gap: 16px; }
   .folder-title { font-size: 32px; }
-  .folder-media { height: 50vh; }
+  .folder-media { height: auto; aspect-ratio: 16 / 10; }
 
   .contact { margin-top: 140px; }
   .contact-inner { gap: 56px; }
